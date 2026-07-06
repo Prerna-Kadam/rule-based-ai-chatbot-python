@@ -1,0 +1,25 @@
+
+[06-07-2026 23:28:26]
+User : Hello
+Bot  : Hi, Welcome. How can I help you?
+---------------------------------
+
+[06-07-2026 23:28:35]
+User : motivate me
+Bot  : Every expert was once a beginner.
+---------------------------------
+
+[06-07-2026 23:29:01]
+User : calculate 10+10
+Bot  : The Answer is 20
+---------------------------------
+
+[06-07-2026 23:30:26]
+User : I am so happy today
+Bot  : That's great to hear! Keep that positive energy going
+---------------------------------
+
+[06-07-2026 23:30:36]
+User : okay bye
+Bot  : Goodbye! Keep learning and keep smiling
+---------------------------------
